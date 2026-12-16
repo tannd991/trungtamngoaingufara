@@ -1,0 +1,16 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/en",
+      "destination": "/en/home/",
+      "permanent": false
+    },
+    {
+      "source": "/en/",
+      "destination": "/en/home/",
+      "permanent": false
+    }
+  ]
+}
